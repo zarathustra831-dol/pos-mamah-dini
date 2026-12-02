@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mamah Dini - Pemesanan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="login-page">
+    <div class="login-card">
+
+      <div class="logo">MAMAH DINI</div>
+      <p class="subtitle">Selamat Datang! Silakan isi data untuk memesan.</p>
+
+      <form id="buyerForm" onsubmit="startBuyerOrder(event)">
+
+        <div class="field">
+          <label>Nama Pembeli</label>
+          <input
+            type="text"
+            id="buyerName"
+            placeholder="Masukkan nama lengkap"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label>Kelas</label>
+          <input
+            type="text"
+            id="buyerClass"
+            placeholder="Contoh: XI RPL 1"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn btn-block">
+          Mulai Pesan
+        </button>
+
+      </form>
+
+      <div style="text-align:center;margin-top:25px">
+        <p class="muted" style="margin-bottom:8px">
+          Pegawai Mamah Dini?
+        </p>
+
+        <a href="login.html" style="color:#d71920;font-weight:700">
+          Login Admin / Kasir
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/pembeli.js"></script>
+
+</body>
+</html>
